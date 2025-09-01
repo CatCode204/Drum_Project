@@ -14,7 +14,7 @@ document.addEventListener("keydown",drumSOnEventHandler);
 document.addEventListener("keydown",drumDOnEventHandler);
 document.addEventListener("keydown",drumJOnEventHandler);
 document.addEventListener("keydown",drumKOnEventHandler);
-document.addEventListener("keypdown",drumLOnEventHandler);
+document.addEventListener("keydown",drumLOnEventHandler);
 
 function drumWOnEventHandler(event) {
     if (event.type !== "click" && event.key !== "w") return;
@@ -59,6 +59,7 @@ function drumKOnEventHandler(event) {
 }
 
 function drumLOnEventHandler(event) {
+    console.log("Here");
     if (event.type !== "click" && event.key !== "l") return;
     new Audio("sounds/kick-bass.mp3").play();
     document.querySelector(".l").classList.add("pressed");
