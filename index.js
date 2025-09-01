@@ -6,17 +6,21 @@ document.querySelector(".j.drum").addEventListener("click",drumJOnEventHandler);
 document.querySelector(".k.drum").addEventListener("click",drumKOnEventHandler);
 document.querySelector(".l.drum").addEventListener("click",drumLOnEventHandler);
 
-document.addEventListener("keypress",drumWOnEventHandler);
-document.addEventListener("keypress",drumAOnEventHandler);
-document.addEventListener("keypress",drumSOnEventHandler);
-document.addEventListener("keypress",drumDOnEventHandler);
-document.addEventListener("keypress",drumJOnEventHandler);
-document.addEventListener("keypress",drumKOnEventHandler);
-document.addEventListener("keypress",drumLOnEventHandler);
+document.querySelector(".l.drum").classList
+
+document.addEventListener("keydown",drumWOnEventHandler);
+document.addEventListener("keydown",drumAOnEventHandler);
+document.addEventListener("keydown",drumSOnEventHandler);
+document.addEventListener("keydown",drumDOnEventHandler);
+document.addEventListener("keydown",drumJOnEventHandler);
+document.addEventListener("keydown",drumKOnEventHandler);
+document.addEventListener("keypdown",drumLOnEventHandler);
 
 function drumWOnEventHandler(event) {
     if (event.type !== "click" && event.key !== "w") return;
     new Audio("sounds/tom-1.mp3").play();
+    document.querySelector(".w").classList.add("pressed");
+    setTimeout(function() {document.querySelector(".w").classList.remove("pressed");},1500);
 }
 
 function drumAOnEventHandler(event) {
